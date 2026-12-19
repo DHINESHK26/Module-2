@@ -9,8 +9,22 @@ To write a Python program that defines a **lambda function** which takes two arg
 3. Call the function with the user inputs and print the result.
 
 ## 🧾 Program
-Add code here
+
+```python
+num1 = int(input("Enter the first number: "))
+num2 = int(input("Enter the second number: "))
+f = lambda a, b: a + b
+print("Sum:", f(num1, num2))
+```
 
 ## Output
 
+```text
+Enter the first number: 5
+Enter the second number: 7
+Sum: 12
+```
+
 ## Result
+
+Thus, the Python program using a lambda function to add two numbers was executed successfully and the output was verified.
